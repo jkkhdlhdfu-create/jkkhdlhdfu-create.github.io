@@ -1,0 +1,10 @@
+{
+  "name": "تحدي النجوم",
+  "short_name": "تحدي النجوم",
+  "description": "لعبة تحدي النجوم، اجمع النجوم وتجنب العوائق وحاول تحقيق أعلى نتيجة.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#10152b",
+  "theme_color": "#10152b"
+}
